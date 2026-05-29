@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "797652638404",
+    "project_id": "app-for-jihc",
+    "storage_bucket": "app-for-jihc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:797652638404:android:07f598994f5feede71c791",
+        "android_client_info": {
+          "package_name": "appfor.jihc"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "797652638404-61t2ecn962mikpatlnuoptkn6us25151.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "appfor.jihc",
+            "certificate_hash": "149a5a14102ec9b3cd8ab76473a5f779b09da9ee"
+          }
+        },
+        {
+          "client_id": "797652638404-6moab9avtb3p7rfgtg6ukf3i0t8358hg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBD1aUtDbZU7i3FQUoyTNmfP2NvbAS0pTo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "797652638404-6moab9avtb3p7rfgtg6ukf3i0t8358hg.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "797652638404-0ft0plnb74fvc0u47gb3hsm3j8eufe0n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.zejnep.flutterApplication2"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

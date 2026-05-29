@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "797652638404",
+    "project_id": "app-for-jihc",
+    "storage_bucket": "app-for-jihc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:797652638404:android:07f598994f5feede71c791",
+        "android_client_info": {
+          "package_name": "appfor.jihc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBD1aUtDbZU7i3FQUoyTNmfP2NvbAS0pTo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
